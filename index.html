@@ -1,0 +1,1019 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cerrajería Beto Soluciones | Cerrajería Automotriz 24 Horas Armenia</title>
+  <meta
+    name="description"
+    content="Cerrajería Beto Soluciones en Armenia. Cerrajería automotriz 24 horas, apertura de vehículos, llaves, cerraduras y atención urgente. Cra. 25 #20-27 local 2, Armenia, Quindío."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --yellow: #facc15;
+      --yellow-dark: #ca8a04;
+      --black: #070a0f;
+      --dark: #111827;
+      --gray: #64748b;
+      --soft: #f8fafc;
+      --white: #ffffff;
+      --line: #e5e7eb;
+      --green: #25d366;
+      --blue: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Manrope", sans-serif;
+      color: var(--dark);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: auto;
+    }
+
+    .topbar {
+      background: var(--yellow);
+      color: #1f2937;
+      font-weight: 900;
+      font-size: 0.92rem;
+    }
+
+    .topbar .container {
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      background: rgba(7, 10, 15, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .nav {
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      color: var(--white);
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand strong {
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--white);
+    }
+
+    .brand span {
+      color: var(--yellow);
+      font-weight: 900;
+      font-size: 0.84rem;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      min-height: 52px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 22px;
+      border-radius: 8px;
+      font-weight: 900;
+      transition: 0.25s ease;
+      border: 0;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.04);
+    }
+
+    .btn-yellow {
+      background: var(--yellow);
+      color: #1f2937;
+      box-shadow: 0 16px 34px rgba(250, 204, 21, 0.28);
+    }
+
+    .btn-dark {
+      background: var(--black);
+      color: var(--white);
+      box-shadow: 0 16px 34px rgba(7, 10, 15, 0.2);
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--black);
+      box-shadow: 0 16px 34px rgba(7, 10, 15, 0.22);
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: #052e16;
+      box-shadow: 0 16px 34px rgba(37, 211, 102, 0.3);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      color: var(--white);
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(7,10,15,0.94), rgba(7,10,15,0.72), rgba(7,10,15,0.30)),
+        url("https://images.pexels.com/photos/97079/pexels-photo-97079.jpeg?auto=compress&cs=tinysrgb&w=1900") center/cover no-repeat;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 110px;
+      background: linear-gradient(0deg, var(--white), transparent);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 780px;
+      padding: 98px 0 125px;
+      animation: fadeUp 0.8s ease both;
+    }
+
+    .badge {
+      width: fit-content;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 15px;
+      margin-bottom: 24px;
+      border-radius: 999px;
+      color: #fef9c3;
+      background: rgba(250, 204, 21, 0.14);
+      border: 1px solid rgba(250, 204, 21, 0.42);
+      font-weight: 900;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--yellow);
+      animation: dotPulse 1.5s infinite;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 5.15rem);
+      line-height: 1.02;
+      letter-spacing: 0;
+      margin-bottom: 22px;
+    }
+
+    .hero-text {
+      max-width: 690px;
+      color: #e5e7eb;
+      font-size: clamp(1.06rem, 2.4vw, 1.32rem);
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .hero-info {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      max-width: 830px;
+    }
+
+    .info {
+      padding: 16px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.14);
+    }
+
+    .info b {
+      display: block;
+      color: var(--white);
+      font-size: 1.04rem;
+      margin-bottom: 2px;
+    }
+
+    .info span {
+      color: #cbd5e1;
+      font-size: 0.92rem;
+    }
+
+    section {
+      padding: 88px 0;
+    }
+
+    .section-head {
+      max-width: 760px;
+      margin-bottom: 38px;
+    }
+
+    .eyebrow {
+      color: var(--yellow-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.82rem;
+      font-weight: 900;
+    }
+
+    .section-head h2 {
+      margin-top: 10px;
+      color: var(--black);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1.08;
+    }
+
+    .section-head p {
+      margin-top: 12px;
+      color: var(--gray);
+      font-size: 1.05rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .services-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .card {
+      position: relative;
+      padding: 28px;
+      border-radius: 8px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 48px rgba(15, 23, 42, 0.08);
+      transition: 0.25s ease;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 100%;
+      background: var(--yellow);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 26px 60px rgba(15, 23, 42, 0.14);
+    }
+
+    .card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .icon {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background: #fef9c3;
+      color: #854d0e;
+      font-size: 1.55rem;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      color: var(--black);
+      font-size: 1.14rem;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--gray);
+      font-size: 0.96rem;
+    }
+
+    .emergency {
+      position: relative;
+      color: var(--white);
+      background: var(--black);
+      overflow: hidden;
+    }
+
+    .emergency::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(250,204,21,0.18), transparent 42%),
+        radial-gradient(circle at 90% 25%, rgba(37,99,235,0.24), transparent 30%);
+      pointer-events: none;
+    }
+
+    .emergency-wrap {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .emergency h2 {
+      font-size: clamp(2.1rem, 5vw, 3.75rem);
+      line-height: 1.05;
+      margin-bottom: 18px;
+    }
+
+    .emergency p {
+      color: #d1d5db;
+      font-size: 1.12rem;
+      margin-bottom: 28px;
+    }
+
+    .steps {
+      display: grid;
+      gap: 14px;
+    }
+
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 18px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .step b {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 34px;
+      border-radius: 50%;
+      background: var(--yellow);
+      color: #1f2937;
+    }
+
+    .step strong {
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .step span {
+      color: #cbd5e1;
+      font-size: 0.94rem;
+    }
+
+    .trust {
+      background: var(--soft);
+    }
+
+    .trust-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact {
+      background:
+        linear-gradient(rgba(248,250,252,0.94), rgba(248,250,252,0.94)),
+        url("https://images.pexels.com/photos/97079/pexels-photo-97079.jpeg?auto=compress&cs=tinysrgb&w=1600") center/cover no-repeat;
+    }
+
+    .contact-panel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: stretch;
+      padding: 34px;
+      border-radius: 8px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      box-shadow: 0 28px 70px rgba(15, 23, 42, 0.14);
+    }
+
+    .contact-panel h2 {
+      color: var(--black);
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 13px;
+      margin: 24px 0;
+      color: var(--gray);
+      font-weight: 800;
+    }
+
+    .contact-list span {
+      padding: 14px;
+      border-radius: 8px;
+      background: var(--soft);
+      border: 1px solid var(--line);
+    }
+
+    .map iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 350px;
+      border: 0;
+      border-radius: 8px;
+    }
+
+    .floating-actions {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 100;
+      display: grid;
+      gap: 13px;
+    }
+
+    .float-btn {
+      position: relative;
+      width: 62px;
+      height: 62px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--white);
+      font-size: 1.45rem;
+      box-shadow: 0 18px 36px rgba(0,0,0,0.26);
+      transition: 0.25s ease;
+    }
+
+    .float-btn:hover {
+      transform: translateY(-5px) scale(1.04);
+    }
+
+    .float-btn::before {
+      content: "";
+      position: absolute;
+      inset: -7px;
+      border-radius: inherit;
+      opacity: 0;
+      transform: scale(0.82);
+      animation: ring 2s infinite;
+    }
+
+    .float-whatsapp {
+      background: var(--green);
+    }
+
+    .float-whatsapp::before {
+      border: 2px solid rgba(37, 211, 102, 0.65);
+    }
+
+    .float-call {
+      background: var(--black);
+    }
+
+    .float-call::before {
+      border: 2px solid rgba(250, 204, 21, 0.65);
+      animation-delay: 0.45s;
+    }
+
+    .mobile-bar {
+      display: none;
+    }
+
+    footer {
+      padding: 28px 0;
+      background: var(--black);
+      color: #cbd5e1;
+      text-align: center;
+      font-size: 0.94rem;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes dotPulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.72);
+      }
+      70% {
+        box-shadow: 0 0 0 10px rgba(250, 204, 21, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(250, 204, 21, 0);
+      }
+    }
+
+    @keyframes ring {
+      0% {
+        opacity: 0.82;
+        transform: scale(0.82);
+      }
+      70% {
+        opacity: 0;
+        transform: scale(1.35);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(1.35);
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .container {
+        width: min(94%, 920px);
+      }
+
+      .hero {
+        min-height: 82vh;
+      }
+
+      .services-grid,
+      .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .emergency-wrap,
+      .contact-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .map iframe {
+        min-height: 320px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 76px;
+      }
+
+      .topbar .container {
+        justify-content: center;
+        text-align: center;
+        padding: 9px 0;
+        font-size: 0.84rem;
+      }
+
+      .nav {
+        min-height: 66px;
+      }
+
+      .brand strong {
+        font-size: 0.98rem;
+      }
+
+      .brand span {
+        font-size: 0.76rem;
+      }
+
+      .nav-actions {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+        background-position: center;
+      }
+
+      .hero-content {
+        padding: 82px 0 86px;
+      }
+
+      h1 {
+        font-size: clamp(2.12rem, 12vw, 3.35rem);
+        line-height: 1.05;
+      }
+
+      .hero-text {
+        font-size: 1rem;
+      }
+
+      .hero-actions .btn,
+      .emergency .btn,
+      .contact-panel .btn {
+        width: 100%;
+      }
+
+      .hero-info,
+      .services-grid,
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .section-head h2,
+      .emergency h2,
+      .contact-panel h2 {
+        font-size: clamp(1.85rem, 9vw, 2.65rem);
+      }
+
+      .card {
+        padding: 22px;
+      }
+
+      .contact-panel {
+        padding: 20px;
+      }
+
+      .contact-list span {
+        font-size: 0.92rem;
+        overflow-wrap: anywhere;
+      }
+
+      .map iframe {
+        min-height: 280px;
+      }
+
+      .floating-actions {
+        display: none;
+      }
+
+      .mobile-bar {
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        z-index: 110;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        padding: 10px;
+        background: rgba(255,255,255,0.96);
+        border-top: 1px solid var(--line);
+        backdrop-filter: blur(14px);
+      }
+
+      .mobile-bar .btn {
+        min-height: 52px;
+        padding: 0 10px;
+        font-size: 0.92rem;
+      }
+
+      footer {
+        padding: 24px 14px 92px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .container {
+        width: 91%;
+      }
+
+      .hero-content {
+        padding: 68px 0 72px;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 13vw, 2.85rem);
+      }
+
+      .btn {
+        min-height: 50px;
+        padding: 0 16px;
+        font-size: 0.9rem;
+      }
+
+      .badge {
+        font-size: 0.8rem;
+        padding: 8px 12px;
+      }
+
+      .card,
+      .contact-panel {
+        padding: 18px;
+      }
+
+      .map iframe {
+        min-height: 250px;
+      }
+
+      .mobile-bar {
+        gap: 8px;
+        padding: 8px;
+      }
+
+      .mobile-bar .btn {
+        font-size: 0.86rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>Cerrajería automotriz 24 horas en Armenia</span>
+      <span>Cra. 25 #20-27 local 2, Armenia, Quindío</span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <strong>Cerrajería Beto Soluciones</strong>
+        <span>Cerrajería Automotriz 24 Horas</span>
+      </a>
+
+      <div class="nav-actions">
+        <a class="btn btn-white" href="tel:+57TU_NUMERO">Llamar ahora</a>
+        <a class="btn btn-yellow" href="https://wa.me/57TU_NUMERO" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="badge">
+          <span class="dot"></span>
+          Disponible 24/7 · Atención urgente
+        </div>
+
+        <h1>Cerrajería Beto Soluciones Automotriz</h1>
+
+        <p class="hero-text">
+          Servicio especializado en cerrajería automotriz en Armenia.
+          Apertura de vehículos, llaves, cerraduras y soluciones rápidas las 24 horas.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-yellow" href="https://wa.me/57TU_NUMERO?text=Hola%2C%20necesito%20servicio%20de%20cerrajer%C3%ADa%20automotriz%20en%20Armenia" target="_blank" rel="noopener">
+            Solicitar por WhatsApp
+          </a>
+          <a class="btn btn-white" href="tel:+57TU_NUMERO">
+            Llamar ahora
+          </a>
+        </div>
+
+        <div class="hero-info">
+          <div class="info">
+            <b>24 horas</b>
+            <span>Servicio todos los días</span>
+          </div>
+
+          <div class="info">
+            <b>Automotriz</b>
+            <span>Llaves, apertura y cerraduras</span>
+          </div>
+
+          <div class="info">
+            <b>Armenia</b>
+            <span>Cra. 25 #20-27 local 2</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Servicios</span>
+          <h2>Soluciones automotrices rápidas y profesionales</h2>
+          <p>
+            Atención para emergencias, pérdida de llaves, apertura de vehículos y seguridad automotriz.
+          </p>
+        </div>
+
+        <div class="grid services-grid">
+          <article class="card">
+            <div class="icon">🚗</div>
+            <h3>Apertura de vehículos</h3>
+            <p>Apertura rápida para carros bloqueados o llaves olvidadas dentro del vehículo.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🔑</div>
+            <h3>Llaves automotrices</h3>
+            <p>Soluciones para llaves perdidas, partidas o dañadas según el caso del vehículo.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🛡️</div>
+            <h3>Cerraduras automotrices</h3>
+            <p>Revisión y solución de problemas en cerraduras, puertas y sistemas de acceso.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">⏱️</div>
+            <h3>Servicio 24 horas</h3>
+            <p>Atención urgente en Armenia para ayudarte cuando más lo necesitas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="emergency">
+      <div class="container emergency-wrap">
+        <div>
+          <span class="eyebrow" style="color:#fef08a;">Emergencias automotrices</span>
+          <h2>¿Te quedaste por fuera de tu vehículo?</h2>
+          <p>
+            Comunícate ahora con Cerrajería Beto Soluciones. Te atendemos 24 horas
+            para resolver urgencias de cerrajería automotriz en Armenia.
+          </p>
+
+          <a class="btn btn-yellow" href="https://wa.me/57TU_NUMERO?text=Hola%2C%20tengo%20una%20emergencia%20de%20cerrajer%C3%ADa%20automotriz%20en%20Armenia" target="_blank" rel="noopener">
+            Necesito ayuda ahora
+          </a>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <b>1</b>
+            <div>
+              <strong>Escríbenos o llama</strong>
+              <span>Recibimos tu solicitud de inmediato.</span>
+            </div>
+          </div>
+
+          <div class="step">
+            <b>2</b>
+            <div>
+              <strong>Confirmamos tu ubicación</strong>
+              <span>Atención en Armenia y zonas cercanas.</span>
+            </div>
+          </div>
+
+          <div class="step">
+            <b>3</b>
+            <div>
+              <strong>Resolución profesional</strong>
+              <span>Servicio rápido, cuidadoso y confiable.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Confianza</span>
+          <h2>Servicio pensado para convertir visitas en clientes</h2>
+        </div>
+
+        <div class="grid trust-grid">
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>Respuesta rápida</h3>
+            <p>Ideal para emergencias con vehículos, llaves y cerraduras.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🌙</div>
+            <h3>Horario 24/7</h3>
+            <p>Atención permanente todos los días, de día o de noche.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">📍</div>
+            <h3>Ubicación local</h3>
+            <p>Cra. 25 #20-27 local 2, Armenia, Quindío.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="container contact-panel">
+        <div>
+          <span class="eyebrow">Contacto</span>
+          <h2>Solicita atención automotriz inmediata</h2>
+          <p>
+            Cerrajería Beto Soluciones está disponible 24 horas para ayudarte en Armenia.
+          </p>
+
+          <div class="contact-list">
+            <span>Nombre: Cerrajería Beto Soluciones</span>
+            <span>Especialidad: Cerrajería automotriz</span>
+            <span>Horario: 24 horas / 7 días</span>
+            <span>Dirección: Cra. 25 #20-27 local 2, Armenia, Quindío</span>
+            <span>Teléfono / WhatsApp: TU_NUMERO</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-yellow" href="https://wa.me/57TU_NUMERO?text=Hola%2C%20quiero%20solicitar%20servicio%20de%20cerrajer%C3%ADa%20automotriz%20en%20Armenia" target="_blank" rel="noopener">
+              Contactar por WhatsApp
+            </a>
+            <a class="btn btn-dark" href="tel:+57TU_NUMERO">
+              Llamar ahora
+            </a>
+          </div>
+        </div>
+
+        <div class="map">
+          <iframe
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Cra.%2025%20%2320-27%20local%202%2C%20Armenia%2C%20Quind%C3%ADo&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="floating-actions">
+    <a
+      class="float-btn float-whatsapp"
+      href="https://wa.me/57TU_NUMERO?text=Hola%2C%20necesito%20servicio%20de%20cerrajer%C3%ADa%20automotriz%20en%20Armenia"
+      target="_blank"
+      rel="noopener"
+      aria-label="WhatsApp"
+    >
+      💬
+    </a>
+
+    <a
+      class="float-btn float-call"
+      href="tel:+57TU_NUMERO"
+      aria-label="Llamar ahora"
+    >
+      📞
+    </a>
+  </div>
+
+  <div class="mobile-bar">
+    <a class="btn btn-green" href="https://wa.me/57TU_NUMERO?text=Hola%2C%20necesito%20servicio%20de%20cerrajer%C3%ADa%20automotriz%20en%20Armenia" target="_blank" rel="noopener">
+      WhatsApp
+    </a>
+
+    <a class="btn btn-dark" href="tel:+57TU_NUMERO">
+      Llamar
+    </a>
+  </div>
+
+  <footer>
+    Cerrajería Beto Soluciones · Cerrajería Automotriz 24 Horas · Cra. 25 #20-27 local 2, Armenia, Quindío
+  </footer>
+</body>
+</html>
